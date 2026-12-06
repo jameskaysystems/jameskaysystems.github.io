@@ -6,4 +6,4 @@ title: "James Kay Systems"
 
 Apps by James Kay Systems LLC.
 
-- [Baby Play](baby-play/support/): a toy for babies and toddlers. [Privacy policy](baby-play/privacy/)
+- [Giggle Pond](baby-play/support/): sensory toys and games for ages 0 to 5. [Privacy policy](baby-play/privacy/)

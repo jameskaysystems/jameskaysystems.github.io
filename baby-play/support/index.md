@@ -1,14 +1,14 @@
 ---
-title: "Giggle Pond: Support"
+title: "Little Hands: Support"
 ---
 
-# Giggle Pond: Support
+# Little Hands: Support
 
 **Contact:** open an issue at [github.com/jameskaysystems/jameskaysystems.github.io/issues](https://github.com/jameskaysystems/jameskaysystems.github.io/issues).
 
-## Locking the phone to Giggle Pond
+## Locking the phone to Little Hands
 1. Turn on Guided Access once in Settings > Accessibility > Guided Access.
-2. Open Giggle Pond, triple-click the side or top button (or the Home button if your device has one) and tap Start.
+2. Open Little Hands, triple-click the side or top button (or the Home button if your device has one) and tap Start.
 3. To end it, triple-click again, enter your Guided Access passcode and tap End.
 
 While the phone is locked, the toy picker, the sound menu and the parent notes disappear.
@@ -17,7 +17,7 @@ While the phone is locked, the toy picker, the sound menu and the parent notes d
 Check the volume, and that silent mode is off.
 
 ## Mirror shows no picture
-Allow the camera for Giggle Pond in iOS Settings. The picture is never recorded, saved or sent anywhere.
+Allow the camera for Little Hands in iOS Settings. The picture is never recorded, saved or sent anywhere.
 
 ## Privacy
-Giggle Pond collects no data. See the [privacy policy](../privacy/).
+Little Hands collects no data. See the [privacy policy](../privacy/).

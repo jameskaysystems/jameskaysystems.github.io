@@ -4,7 +4,7 @@ title: "Little Hands: Support"
 
 # Little Hands: Support
 
-**Contact:** open an issue at [github.com/jameskaysystems/jameskaysystems.github.io/issues](https://github.com/jameskaysystems/jameskaysystems.github.io/issues).
+For help with Little Hands, email [support@littlehandsapp.com](mailto:support@littlehandsapp.com). You can also [open a public GitHub issue](https://github.com/jameskaysystems/jameskaysystems.github.io/issues).
 
 ## Locking the phone to Little Hands
 1. Turn on Guided Access once in Settings > Accessibility > Guided Access.

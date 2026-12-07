@@ -4,7 +4,7 @@ title: "Little Hands: Privacy Policy"
 
 # Little Hands: Privacy Policy
 
-*Effective date: 5 December 2026*
+*Effective date: 7 December 2026*
 
 Little Hands is a toy app for babies and toddlers. It is built so that it does not need, collect or share any information about you or your child.
 
@@ -30,4 +30,4 @@ If this policy changes, the new version will be posted at this address with a ne
 This page is hosted by GitHub, which may log visits to it under GitHub's own privacy statement. Little Hands itself does not see those logs.
 
 ## Contact
-Questions about this policy: open an issue at github.com/jameskaysystems/jameskaysystems.github.io/issues.
+For questions about this policy, email [support@littlehandsapp.com](mailto:support@littlehandsapp.com). You can also [open a public GitHub issue](https://github.com/jameskaysystems/jameskaysystems.github.io/issues).
